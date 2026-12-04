@@ -52,20 +52,35 @@ public class ConditionalsExercises {
 //            System.out.println("Numero es impar");
 
         // 5. Verifica si un número está en el rango de 1 a 100.
-        int numero = 10;
-
-        if (numero >=1 && numero <=100 ){
-            System.out.printf("El numero %d esta en el rago de 1 a 100", numero);
-        }else
-            System.out.println("No esta en el rango");
-
-        boolean enRango = ValueRange.of(1, 100).isValidIntValue(numero);
-        if (enRango){
-            System.out.println("\nEn el rango");
-        }else
-            System.out.println("Fuera del rango");
+//        int numero = 10;
+//
+//        if (numero >=1 && numero <=100 ){
+//            System.out.printf("El numero %d esta en el rago de 1 a 100", numero);
+//        }else
+//            System.out.println("No esta en el rango");
+//
+//        boolean enRango = ValueRange.of(1, 100).isValidIntValue(numero);
+//        if (enRango){
+//            System.out.println("\nEn el rango");
+//        }else
+//            System.out.println("Fuera del rango");
 
         // 6. Declara una variable con el día de la semana (1-7) y muestra su nombre con switch.
+
+        int dia = 3;
+
+        String nombreDia = switch (dia) {
+            case 1 -> "Lunes";
+            case 2 -> "Martes";
+            case 3 -> "Miércoles";
+            case 4 -> "Jueves";
+            case 5 -> "Viernes";
+            case 6 -> "Sábado";
+            case 7 -> "Domingo";
+            default -> "Número inválido (debe ser entre 1 y 7)";
+        };
+        System.out.println(nombreDia);
+
 
         // 7. Simula un sistema de notas: muestra "Sobresaliente", "Aprobado" o "Suspenso" según la nota (0-100).
 
