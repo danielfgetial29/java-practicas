@@ -81,8 +81,23 @@ public class ConditionalsExercises {
         };
         System.out.println(nombreDia);
 
-
         // 7. Simula un sistema de notas: muestra "Sobresaliente", "Aprobado" o "Suspenso" según la nota (0-100).
+
+        int nota = 50;
+
+        boolean sobresaliente = ValueRange.of(81, 100).isValidIntValue(nota);
+        boolean aprobada = ValueRange.of(61, 80).isValidIntValue(nota);
+        boolean suspenso = ValueRange.of(30, 60).isValidIntValue(nota);
+        //  boolean reprobado = ValueRange.of(1, 29).isValidIntValue(nota);
+
+        if (sobresaliente){
+            System.out.println("Tu nota es sobresaliente");
+        } else if (aprobada) {
+            System.out.println("Estas Aprobrado");
+        } else if (suspenso) {
+            System.out.println("Tu nota esta en suspenso");
+        }else
+            System.out.println("Estas REPROBADO");
 
         // 8. Escribe un programa que determine si puedes entrar al cine: debes tener al menos 15 años o ir acompañado.
 
@@ -94,3 +109,4 @@ public class ConditionalsExercises {
         scanner.close();
     }
 }
+
