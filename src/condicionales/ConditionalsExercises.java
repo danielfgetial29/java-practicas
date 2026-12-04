@@ -89,7 +89,6 @@ public class ConditionalsExercises {
         boolean aprobada = ValueRange.of(61, 80).isValidIntValue(nota);
         boolean suspenso = ValueRange.of(30, 60).isValidIntValue(nota);
         //  boolean reprobado = ValueRange.of(1, 29).isValidIntValue(nota);
-
         if (sobresaliente){
             System.out.println("Tu nota es sobresaliente");
         } else if (aprobada) {
