@@ -7,5 +7,4 @@ public class Cliente {
             String puesto; // package
     protected String nombre;
     public String ciudad;
-
 }
